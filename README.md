@@ -12,7 +12,7 @@ To measure propagation loss and bending losses for two different wavelengths in 
 
 1.Import the required Python libraries, namely NumPy, Pandas, and Matplotlib, for calculations, tabulation, and plotting graphs.
 
-2.Define the fiber lengths, input and output amplitudes, and bending diameters with their corresponding input and output amplitudes.
+2.Define the fiber lengths, input and output amplitudes, and bending diameters with  their corresponding input and output amplitudes.
 
 3.Calculate propagation loss for different fiber lengths using the input and output amplitudes.
 
